@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI study planner</title>
+<meta name="description" content="Builds a study timetable from your subjects, exam dates and free hours, ranks topics by priority, tracks scores and progress, and reschedules missed sessions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div><h1>AI study planner</h1><p class="date" id="today"></p></div>
+    <button class="btn" data-act="rebuild">Rebuild plan</button>
+  </header>
+  <div id="banner"></div>
+  <nav class="nav" id="nav" role="tablist" aria-label="Sections"></nav>
+  <main id="view"></main>
+</div>
+
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

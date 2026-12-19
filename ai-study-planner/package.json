@@ -1,0 +1,17 @@
+{
+  "name": "ai-study-planner",
+  "version": "1.0.0",
+  "description": "Study planner that builds a personalised timetable from subjects, exam dates and available hours, ranks topics by priority and adapts to missed sessions.",
+  "private": true,
+  "scripts": {
+    "start": "serve . -l 3000",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
